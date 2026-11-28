@@ -1,0 +1,89 @@
+{
+  "model_name": "DeepCSAT (tuned)",
+  "framework": "tensorflow 2.21.0 / keras 3.15.1",
+  "trained_at": "2026-11-28 19:12",
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "dissat_threshold": 0.33017289638519287,
+  "hyperparameters": {
+    "text_embed_dim": 32,
+    "text_seq_len": 30,
+    "arch": "256-128-64",
+    "dropout": 0.30000000000000004,
+    "l2": 1e-06,
+    "learning_rate": 0.002,
+    "emb_scale": 1.5
+  },
+  "test_metrics": {
+    "accuracy": 0.7198727399705129,
+    "macro_f1": 0.26402442161631196,
+    "weighted_f1": 0.6425916944688745,
+    "qwk": 0.40672963055048506,
+    "mae_expected": 1.0064127540143293,
+    "dissat_auc": 0.8144688777625998
+  },
+  "cv_metrics": {
+    "accuracy": {
+      "mean": 0.7179265954533005,
+      "std": 0.003500776238339759
+    },
+    "macro_f1": {
+      "mean": 0.26517472582867346,
+      "std": 0.0013087697247503877
+    },
+    "weighted_f1": {
+      "mean": 0.6427263966257565,
+      "std": 0.0023963368783135566
+    },
+    "qwk": {
+      "mean": 0.41135687076759686,
+      "std": 0.012955772928430974
+    },
+    "mae_expected": {
+      "mean": 0.9990515043770518,
+      "std": 0.016523174817098227
+    },
+    "dissat_auc": {
+      "mean": 0.8024585149466373,
+      "std": 0.011366889440940426
+    }
+  },
+  "categorical_features": [
+    "channel_name",
+    "category",
+    "product_category",
+    "manager",
+    "tenure_bucket",
+    "agent_shift",
+    "report_dow",
+    "response_bucket",
+    "sub_category",
+    "supervisor",
+    "agent_name",
+    "customer_city"
+  ],
+  "numeric_features": [
+    "response_time_log",
+    "response_time_invalid",
+    "report_hour_sin",
+    "report_hour_cos",
+    "is_weekend",
+    "order_to_report_days_log",
+    "has_order_date",
+    "item_price_log",
+    "has_item_price",
+    "has_order_id",
+    "survey_lag_days",
+    "has_remark",
+    "remark_char_len_log",
+    "remark_word_count_log",
+    "remark_qmark_count"
+  ],
+  "text_feature": "remarks_clean",
+  "train_rows": 60134
+}
